@@ -1,0 +1,18 @@
+{
+  "name": "nomsoedu",
+  "version": "1.0.0",
+  "description": "NomsoEdu Fullstack Project",
+  "main": "index.js",
+  "scripts": {
+  "client": "npm run dev --prefix client",  
+  "server": "nodemon backend/app.js",
+  "dev": "concurrently \"npm run server\" \"npm run client\""
+},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "nodemon": "^3.1.10"
+  }
+}

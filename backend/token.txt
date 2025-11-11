@@ -1,0 +1,36 @@
+Admin 3:
+{
+  "email": "admin3@example.com",
+  "password": "adminpassword",
+  "role": "admin"
+}
+{
+    "_id": "68a5c0d1c6eec965cf9ec76d",
+    "email": "admin3@example.com",
+    "role": "admin",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4YTVjMGQxYzZlZWM5NjVjZjllYzc2ZCIsImlhdCI6MTc1NTY5NTIyMCwiZXhwIjoxNzU1Njk4ODIwfQ.B2aWcM3Zxowtg05KXQ50Rk670rLBZRoKy1vOE9GhR0w"
+}
+Admin 2
+{
+    "email": "admin@example.com",
+    "password": "adminpassword",
+    "role": "admin"
+}
+{
+    "_id": "68a5d506cf58aef75368763f",
+    "email": "admin@example.com",
+    "role": "admin",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4YTVkNTA2Y2Y1OGFlZjc1MzY4NzYzZiIsImlhdCI6MTc1NTY5ODQzOCwiZXhwIjoxNzU1NzAyMDM4fQ.JMKCpJSzpug-Jm5pLAabIorpGr2fJEtd7tf-Fs9IErE"
+}
+
+student
+{
+    "email": "student@example.com",
+    "password": "studentpassword"
+}
+{
+    "_id": "68a5d6a6cf58aef753687645",
+    "email": "student@example.com",
+    "role": "student",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4YTVkNmE2Y2Y1OGFlZjc1MzY4NzY0NSIsImlhdCI6MTc1NTY5ODg1NCwiZXhwIjoxNzU1NzAyNDU0fQ.8-dfNvQG8pBP4jqzBZ8IgQTgpderMeVDoGqoF-IVFAc"
+}
